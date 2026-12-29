@@ -23,7 +23,7 @@ const hadis40 = [
     sumber: "Sahih Muslim, Kitab al-Iman, Hadis 8; Modul Penghayatan Hadis 40 Imam Nawawi KPM",
     status: "Sahih"
   },
-    {
+  {
     nombor: 3,
     tajuk: "Islam Dibina atas Lima Perkara",
     perawi: "Abdullah bin Umar RA",
