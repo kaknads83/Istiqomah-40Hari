@@ -47,7 +47,7 @@ const hadis40 = [
     sumber: "Sahih al-Bukhari dan Sahih Muslim, Hadis 4 Arba'in Nawawiyyah",
     status: "Sahih"
   },
-    {
+  {
     nombor: 5,
     tajuk: "Larangan Mengada-adakan Perkara Baharu dalam Agama",
     perawi: "Ummul Mukminin Aisyah RA",
