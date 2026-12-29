@@ -5,6 +5,25 @@ let data=load(),day=1,session="pagi",zikirName="Subhanallah";
 function blank(){return {days:{},prayers:{},mathurat:{},zikir:{},quran:{},hadithNotes:{}}}
 function renderHadith(){
  const h = hadis40.find(x => x.nombor === Number(day));
+
+ if(!h) return;
+
+ document.getElementById("hadithTitle").textContent =
+   "Hadis "+h.nombor+": "+h.tajuk;
+
+ document.getElementById("hadithNarrator").textContent =
+   "Perawi: "+h.perawi;
+
+ document.getElementById("hadithArabic").textContent = h.arab;
+ document.getElementById("hadithRumi").textContent = h.rumi;
+ document.getElementById("hadithMeaning").textContent = h.maksud;
+ document.getElementById("hadithLesson").textContent = h.pengajaran;
+ document.getElementById("hadithPractice").textContent = h.amalan;
+
+ document.getElementById("hadithSource").textContent =
+   "Sumber: "+h.sumber+" | Status: "+h.status;
+}
+ const h = hadis40.find(x => x.nombor === Number(day));
  if(!h) return;
 
  document.getElementById("hadithTitle").textContent =
