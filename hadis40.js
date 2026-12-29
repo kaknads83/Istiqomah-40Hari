@@ -59,7 +59,7 @@ const hadis40 = [
     sumber: "Sahih al-Bukhari, Hadis 2697 dan Sahih Muslim, Hadis 1718",
     status: "Sahih"
   },
-    {
+  {
     nombor: 6,
     tajuk: "Perkara Halal, Haram dan Syubhah",
     perawi: "Al-Nu'man bin Basyir RA",
