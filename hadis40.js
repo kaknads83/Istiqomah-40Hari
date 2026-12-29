@@ -23,3 +23,4 @@ const hadis40 = [
     sumber: "Sahih Muslim, Kitab al-Iman, Hadis 8; Modul Penghayatan Hadis 40 Imam Nawawi KPM",
     status: "Sahih"
   }
+];
