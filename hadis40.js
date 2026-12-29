@@ -47,4 +47,16 @@ const hadis40 = [
     sumber: "Sahih al-Bukhari dan Sahih Muslim, Hadis 4 Arba'in Nawawiyyah",
     status: "Sahih"
   },
+    {
+    nombor: 5,
+    tajuk: "Larangan Mengada-adakan Perkara Baharu dalam Agama",
+    perawi: "Ummul Mukminin Aisyah RA",
+    arab: "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ",
+    rumi: "Man ahdatha fi amrina hadha ma laisa minhu fa huwa radd.",
+    maksud: "Sesiapa yang mengada-adakan sesuatu perkara baharu dalam urusan agama kami yang bukan daripadanya, maka perkara itu tertolak.",
+    pengajaran: "Kita hendaklah berpegang kepada al-Quran dan sunnah Rasulullah SAW. Setiap amalan ibadah mestilah mempunyai sandaran daripada ajaran Islam yang benar.",
+    amalan: "Pelajari sumber dan panduan sesuatu amalan sebelum melakukannya. Utamakan amalan yang diajarkan oleh Rasulullah SAW.",
+    sumber: "Sahih al-Bukhari, Hadis 2697 dan Sahih Muslim, Hadis 1718",
+    status: "Sahih"
+  },
 ];
