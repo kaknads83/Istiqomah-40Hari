@@ -4,7 +4,8 @@ const prayers=["Subuh","Zohor","Asar","Maghrib","Isyak"];
 let data=load(),day=1,session="pagi",zikirName="Subhanallah";
 function blank(){return {days:{},prayers:{},mathurat:{},zikir:{},quran:{},hadithNotes:{}}}
 function renderHadith(){
- const h = hadis40.find(x => x.nombor === Number(day));
+ const selectedDay = Number(document.getElementById("hadithDay").value || day);
+ const h = hadis40.find(x => x.nombor === selectedDay);
  if(!h) return;
 
  document.getElementById("hadithTitle").textContent = "Hadis "+h.nombor+": "+h.tajuk;
