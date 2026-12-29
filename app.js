@@ -17,43 +17,7 @@ function renderHadith(){
  document.getElementById("hadithPractice").textContent = h.amalan;
  document.getElementById("hadithSource").textContent = "Sumber: "+h.sumber+" | Status: "+h.status;
 }
-function renderHadith(){
- const h = hadis40.find(x => x.nombor === Number(day));
 
- if(!h) return;
-
- document.getElementById("hadithTitle").textContent =
-   "Hadis "+h.nombor+": "+h.tajuk;
-
- document.getElementById("hadithNarrator").textContent =
-   "Perawi: "+h.perawi;
-
- document.getElementById("hadithArabic").textContent = h.arab;
- document.getElementById("hadithRumi").textContent = h.rumi;
- document.getElementById("hadithMeaning").textContent = h.maksud;
- document.getElementById("hadithLesson").textContent = h.pengajaran;
- document.getElementById("hadithPractice").textContent = h.amalan;
-
- document.getElementById("hadithSource").textContent =
-   "Sumber: "+h.sumber+" | Status: "+h.status;
-}
- const h = hadis40.find(x => x.nombor === Number(day));
- if(!h) return;
-
- document.getElementById("hadithTitle").textContent =
-   "Hadis "+h.nombor+": "+h.tajuk;
-
- document.getElementById("hadithNarrator").textContent =
-   "Perawi: "+h.perawi;
-
- document.getElementById("hadithArabic").textContent = h.arab;
- document.getElementById("hadithRumi").textContent = h.rumi;
- document.getElementById("hadithMeaning").textContent = h.maksud;
- document.getElementById("hadithLesson").textContent = h.pengajaran;
- document.getElementById("hadithPractice").textContent = h.amalan;
- document.getElementById("hadithSource").textContent =
-   "Sumber: "+h.sumber+" | Status: "+h.status;
-}
 function load(){try{return {...blank(),...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{return blank()}}
 function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
 function arr(obj,k){return obj[k]||[]}
