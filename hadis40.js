@@ -35,4 +35,16 @@ const hadis40 = [
     sumber: "Sahih al-Bukhari dan Sahih Muslim",
     status: "Sahih"
   },
+  {
+    nombor: 4,
+    tajuk: "Penciptaan Manusia dan Ketentuan Takdir",
+    perawi: "Abdullah bin Mas'ud RA",
+    arab: "إِنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا نُطْفَةً، ثُمَّ يَكُونُ عَلَقَةً مِثْلَ ذَلِكَ، ثُمَّ يَكُونُ مُضْغَةً مِثْلَ ذَلِكَ، ثُمَّ يُرْسَلُ إِلَيْهِ الْمَلَكُ فَيَنْفُخُ فِيهِ الرُّوحَ",
+    rumi: "Inna ahadakum yujma'u khalquhu fi batni ummihi arba'ina yawman nutfah, thumma yakunu 'alaqatan mithla zalik, thumma yakunu mudghatan mithla zalik, thumma yursalu ilaihil-malaku fa yanfukhu fihir-ruh.",
+    maksud: "Sesungguhnya setiap seorang daripada kamu dihimpunkan kejadiannya dalam perut ibunya selama empat puluh hari sebagai nutfah, kemudian menjadi segumpal darah selama tempoh yang sama, kemudian menjadi segumpal daging selama tempoh yang sama. Kemudian diutuskan malaikat kepadanya lalu ditiupkan roh.",
+    pengajaran: "Kejadian manusia berlaku dengan ketentuan dan kekuasaan Allah SWT. Kita hendaklah yakin kepada takdir Allah serta sentiasa berusaha melakukan amal soleh.",
+    amalan: "Bersyukur kepada Allah SWT atas nikmat kehidupan dan berusaha memperbanyakkan amalan kebaikan setiap hari.",
+    sumber: "Sahih al-Bukhari dan Sahih Muslim, Hadis 4 Arba'in Nawawiyyah",
+    status: "Sahih"
+  },
 ];
