@@ -22,5 +22,17 @@ const hadis40 = [
     amalan: "Laksanakan satu amalan hari ini dengan lebih ikhlas dan bersungguh-sungguh. Sebelum tidur, muhasabah diri dan ingat bahawa Allah SWT sentiasa mengetahui segala perbuatan kita.",
     sumber: "Sahih Muslim, Kitab al-Iman, Hadis 8; Modul Penghayatan Hadis 40 Imam Nawawi KPM",
     status: "Sahih"
-  }
+  },
+    {
+    nombor: 3,
+    tajuk: "Islam Dibina atas Lima Perkara",
+    perawi: "Abdullah bin Umar RA",
+    arab: "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+    rumi: "Buniyal-Islamu 'ala khamsin: syahadati an la ilaha illallah wa anna Muhammadar Rasulullah, wa iqamis-solah, wa ita'iz-zakah, wal-hajj, wa sawmi Ramadan.",
+    maksud: "Islam dibina atas lima perkara, iaitu mengucap dua kalimah syahadah, mendirikan solat, menunaikan zakat, mengerjakan haji dan berpuasa pada bulan Ramadan.",
+    pengajaran: "Lima rukun Islam merupakan asas utama kehidupan seorang Muslim. Kita hendaklah memahami, menghayati dan melaksanakan rukun Islam dengan penuh keikhlasan.",
+    amalan: "Semak dan perbaiki pelaksanaan solat lima waktu. Niatkan setiap ibadah sebagai tanda ketaatan kepada Allah SWT.",
+    sumber: "Sahih al-Bukhari dan Sahih Muslim",
+    status: "Sahih"
+  },
 ];
