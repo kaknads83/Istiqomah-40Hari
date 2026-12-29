@@ -59,4 +59,16 @@ const hadis40 = [
     sumber: "Sahih al-Bukhari, Hadis 2697 dan Sahih Muslim, Hadis 1718",
     status: "Sahih"
   },
+    {
+    nombor: 6,
+    tajuk: "Perkara Halal, Haram dan Syubhah",
+    perawi: "Al-Nu'man bin Basyir RA",
+    arab: "إِنَّ الْحَلَالَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ لَا يَعْلَمُهُنَّ كَثِيرٌ مِنَ النَّاسِ",
+    rumi: "Innal-halala bayyinun wa innal-harama bayyinun wa bainahuma umurun musytabihatun la ya'lamuhunna kathirun minan-nas.",
+    maksud: "Sesungguhnya perkara yang halal itu jelas dan perkara yang haram itu juga jelas. Antara kedua-duanya terdapat perkara-perkara syubhah yang tidak diketahui oleh kebanyakan manusia.",
+    pengajaran: "Kita hendaklah memilih perkara yang halal, menjauhi perkara yang haram dan berhati-hati terhadap perkara yang syubhah.",
+    amalan: "Semak sumber makanan, minuman dan pendapatan kita. Tinggalkan perkara yang meragukan sehingga mendapat kepastian.",
+    sumber: "Sahih al-Bukhari dan Sahih Muslim",
+    status: "Sahih"
+  },
 ];
