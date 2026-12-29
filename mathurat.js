@@ -29,6 +29,14 @@ const mathuratData = [
     arab: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
     rumi: "Allahu la ilaha illa huwal hayyul qayyum. La ta'khuzuhu sinatuw wa la naum. Lahu ma fis samawati wa ma fil ard. Man zallazi yashfa'u 'indahu illa bi iznih. Ya'lamu ma baina aidihim wa ma khalfahum. Wa la yuhituna bishai'im min 'ilmihi illa bima sha'. Wasi'a kursiyyuhus samawati wal ard. Wa la ya'uduhu hifzuhuma wa huwal 'aliyyul 'azim.",
     maksud: "Allah, tiada Tuhan yang berhak disembah melainkan Dia, Yang Maha Hidup lagi Maha Mengurus segala sesuatu. Dia tidak mengantuk dan tidak tidur. Milik-Nya segala yang ada di langit dan di bumi. Tiada sesiapa yang dapat memberi syafaat di sisi-Nya melainkan dengan izin-Nya. Dia mengetahui apa yang ada di hadapan dan di belakang mereka. Mereka tidak mengetahui sesuatu pun daripada ilmu-Nya melainkan apa yang dikehendaki-Nya. Luasnya Kursi-Nya meliputi langit dan bumi. Dia tidak berasa berat memelihara kedua-duanya. Dialah Yang Maha Tinggi lagi Maha Agung.",
+        ulangan: 1
+  },
+  {
+    nombor: 5,
+    tajuk: "Surah al-Baqarah (Ayat 256–257)",
+    arab: "لَا إِكْرَاهَ فِي الدِّينِ ۖ قَدْ تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۚ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ لَا انْفِصَامَ لَهَا ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ ۞ اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُمْ مِنَ الظُّلُمَاتِ إِلَى النُّورِ ۖ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُمْ مِنَ النُّورِ إِلَى الظُّلُمَاتِ ۗ أُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ",
+    rumi: "La ikraha fid-din. Qad tabayyanar-rushdu minal-ghayy. Faman yakfur bit-taghuti wa yu'mim billahi faqad istamsaka bil-'urwatil-wuthqa lanfisama laha. Wallahu sami'un 'alim. Allahu waliyyullazina amanu yukhrijuhum minaz-zulumati ilan-nur. Wallazina kafaru awliya'uhumut-taghutu yukhrijunahum minan-nuri ilaz-zulumat. Ula'ika ashabun-nar, hum fiha khalidun.",
+    maksud: "Tidak ada paksaan dalam agama kerana sesungguhnya telah jelas jalan yang benar daripada jalan yang sesat. Sesiapa yang ingkar kepada taghut dan beriman kepada Allah, maka sesungguhnya dia telah berpegang kepada tali yang sangat teguh yang tidak akan putus. Allah Maha Mendengar lagi Maha Mengetahui. Allah Pelindung orang yang beriman; Dia mengeluarkan mereka daripada kegelapan kepada cahaya. Orang yang kufur pula, pelindung mereka ialah taghut yang mengeluarkan mereka daripada cahaya kepada kegelapan. Mereka itulah penghuni neraka dan mereka kekal di dalamnya.",
     ulangan: 1
   }
 ];
