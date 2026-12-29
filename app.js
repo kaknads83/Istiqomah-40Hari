@@ -57,7 +57,10 @@ document.getElementById("mathuratMinus").onclick=()=>{let k=day+"_"+session;data
 document.getElementById("mathuratReset").onclick=()=>{if(confirm("Set semula kaunter sesi ini?")){data.mathurat[day+"_"+session]=0;save()}};
 document.getElementById("saveQuran").onclick=()=>{let v=Number(document.getElementById("quranPage").value);if(!v||v<1||v>604){alert("Masukkan nombor muka surat antara 1 hingga 604.");return}data.quran[day]=v;save();alert("Rekod Al-Quran disimpan.")};
 const hd=document.getElementById("hadithDay");for(let i=1;i<=40;i++){let o=document.createElement("option");o.value=i;o.textContent=`Hari ${i} · Hadis ${i}`;hd.appendChild(o)}
-hd.onchange=()=>{document.getElementById("hadithNote").value=data.hadithNotes[hd.value]||""};
+hd.onchange=()=>{
+ document.getElementById("hadithNote").value=data.hadithNotes[hd.value]||"";
+ renderHadith();
+};
 document.getElementById("saveHadith").onclick=()=>{data.hadithNotes[hd.value]=document.getElementById("hadithNote").value.trim();save();alert("Catatan hadis disimpan.")};
 document.getElementById("exportData").onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sandaran-istiqomah-40-hari.json";a.click();URL.revokeObjectURL(a.href)};
 document.getElementById("importButton").onclick=()=>document.getElementById("importFile").click();
