@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e8f0e4">
+<meta name="description" content="Jurnal ibadah peribadi ISTIQOMAH 40 HARI">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>ISTIQOMAH 40 HARI</title>
+</head>
+<body>
+<header class="hero">
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <div class="brand">ISTIQOMAH <span>40 HARI</span></div>
+  <p>Perjalanan kecil menuju reda Allah SWT</p>
+  <div class="stats">
+    <div><strong id="dayStat">1/40</strong><small>Hari dipilih</small></div>
+    <div><strong id="completeStat">0</strong><small>Hari lengkap</small></div>
+    <div><strong id="percentStat">0%</strong><small>Kemajuan</small></div>
+  </div>
+  <div class="progress"><div id="overallBar"></div></div>
+</header>
+
+<nav class="tabs" aria-label="Navigasi utama">
+  <button class="tab active" data-tab="amalan">Amalan</button>
+  <button class="tab" data-tab="zikir">Zikir</button>
+  <button class="tab" data-tab="bacaan">Bacaan</button>
+  <button class="tab" data-tab="rekod">Rekod</button>
+</nav>
+
+<main>
+<section id="amalan" class="panel active">
+  <div class="section-head">
+    <div><h1>Amalan harian</h1><p>Tandakan apabila selesai.</p></div>
+    <span class="pill" id="dailyCount">0/8</span>
+  </div>
+  <div class="day-picker">
+    <button id="prevDay" class="round" aria-label="Hari sebelumnya">‹</button>
+    <div><small>HARI</small><strong id="dayLabel">01 / 40</strong></div>
+    <button id="nextDay" class="round" aria-label="Hari seterusnya">›</button>
+  </div>
+  <div class="card" id="taskList"></div>
+  <div class="card">
+    <h2>Rekod solat</h2>
+    <p class="muted">Tandakan solat yang telah ditunaikan.</p>
+    <div id="prayerList" class="check-list"></div>
+    <p class="tiny">Rekod ini ialah catatan peribadi, bukan pengganti kewajipan solat.</p>
+  </div>
+</section>
+
+<section id="zikir" class="panel">
+  <h1>Zikir & tasbih</h1>
+  <p>Berzikir dengan tenang dan penuh penghayatan.</p>
+  <div class="card">
+    <h2>Tasbih Fatimah</h2>
+    <p class="arabic">سُبْحَانَ اللَّهِ</p><p><b>Subhanallah</b> · 33 kali</p>
+    <p class="arabic">الْحَمْدُ لِلَّهِ</p><p><b>Alhamdulillah</b> · 33 kali</p>
+    <p class="arabic">اللَّهُ أَكْبَرُ</p><p><b>Allahu Akbar</b> · 34 kali</p>
+    <p class="tiny">Susunan 33–33–34 dikenali sebagai Tasbih Fatimah.</p>
+  </div>
+  <div class="card">
+    <h2>Kaunter tasbih digital</h2>
+    <label for="zikirSelect">Pilih zikir</label>
+    <select id="zikirSelect">
+      <option value="Subhanallah">Subhanallah</option><option value="Alhamdulillah">Alhamdulillah</option>
+      <option value="La ilaha illallah">La ilaha illallah</option><option value="Allahu Akbar">Allahu Akbar</option>
+    </select>
+    <div class="counter" id="zikirCount">0</div>
+    <div class="button-row"><button class="secondary" id="zikirMinus">−</button><button class="primary big" id="zikirPlus">Kira +1</button></div>
+    <button class="link-button" id="zikirReset">Set semula kaunter</button>
+  </div>
+  <div class="card">
+    <h2>Kaunter Al-Ma’thurat</h2>
+    <div class="segmented"><button class="segment selected" data-session="pagi">🌅 Pagi</button><button class="segment" data-session="petang">🌙 Petang</button></div>
+    <p class="muted">Kira satu setiap kali selesai satu bacaan / item mengikut naskhah yang digunakan.</p>
+    <div class="counter" id="mathuratCount">0</div>
+    <div class="button-row"><button class="secondary" id="mathuratMinus">−</button><button class="primary big" id="mathuratPlus">Kira +1</button></div>
+    <button class="link-button" id="mathuratReset">Set semula sesi ini</button>
+    <p class="tiny">Kaunter ini tidak menentukan bilangan bacaan yang wajib. Ikut panduan naskhah Al-Ma’thurat pilihan anda.</p>
+  </div>
+</section>
+
+<section id="bacaan" class="panel">
+  <h1>Bacaan harian</h1>
+  <div class="card">
+    <h2>Al-Quran</h2>
+    <p>Sasaran: sekurang-kurangnya satu muka surat sehari.</p>
+    <label for="quranPage">Muka surat terakhir dibaca (pilihan)</label>
+    <input id="quranPage" type="number" min="1" max="604" placeholder="Contoh: 1">
+    <button class="primary full" id="saveQuran">Simpan rekod bacaan hari ini</button>
+    <p class="tiny" id="quranSaved"></p>
+  </div>
+  <div class="card">
+    <h2>Doa harian</h2>
+    <p class="arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+    <p><b>Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, waqina 'azaban-nar.</b></p>
+    <p>Maksud: Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, serta peliharalah kami daripada azab neraka.</p>
+    <p class="tiny">Surah al-Baqarah, ayat 201.</p>
+  </div>
+  <div class="card">
+    <h2>Hadis 40 Imam Nawawi</h2>
+    <p>Modul ini disediakan untuk bacaan berperingkat, satu hadis sehari.</p>
+    <p class="notice">Untuk menjaga ketepatan, teks Arab, terjemahan dan huraian 40 hadis perlu diisi atau disemak menggunakan edisi terjemahan yang dipercayai. Aplikasi ini tidak mereka-reka teks hadis.</p>
+    <label for="hadithDay">Pilih hari / nombor hadis</label>
+    <select id="hadithDay"></select>
+    <label for="hadithNote">Catatan pengajaran atau amalan saya</label>
+    <textarea id="hadithNote" rows="4" placeholder="Tulis pengajaran yang dipelajari..."></textarea>
+    <button class="primary full" id="saveHadith">Simpan catatan hadis</button>
+    <p class="tiny" id="hadithSaved"></p>
+  </div>
+</section>
+
+<section id="rekod" class="panel">
+  <h1>Rekod 40 hari</h1>
+  <div class="card">
+    <h2>Perjalanan istiqomah</h2>
+    <p class="muted">Kemajuan dikira berdasarkan lapan amalan yang ditanda lengkap pada setiap hari.</p>
+    <div id="historyGrid" class="history-grid"></div>
+  </div>
+  <div class="card">
+    <h2>Peringatan harian</h2>
+    <p>Gunakan peringatan iPhone supaya rutin tidak mudah terlupa.</p>
+    <ol>
+      <li>Buka aplikasi <b>Reminders</b> pada iPhone.</li>
+      <li>Cipta peringatan berulang untuk Al-Ma’thurat pagi, Al-Ma’thurat petang dan bacaan Al-Quran.</li>
+      <li>Tetapkan masa yang sesuai dengan rutin sendiri.</li>
+    </ol>
+    <p class="tiny">Versi web ini tidak menghantar push notification atau penggera automatik apabila ditutup.</p>
+  </div>
+  <div class="card">
+    <h2>Sandaran rekod</h2>
+    <p class="muted">Simpan salinan rekod atau pindahkan ke peranti lain.</p>
+    <div class="button-row"><button class="primary" id="exportData">Muat turun sandaran</button><button class="secondary" id="importButton">Import sandaran</button></div>
+    <input type="file" id="importFile" accept="application/json" hidden>
+    <button class="link-button danger" id="clearData">Padam semua rekod pada peranti ini</button>
+    <p class="tiny">Rekod disimpan dalam pelayar/peranti ini. Kosongkan data Safari atau tukar peranti boleh menyebabkan rekod tidak tersedia jika tiada sandaran.</p>
+  </div>
+</section>
+</main>
+<footer>اللَّهُمَّ ثَبِّتْ قَلْبِي عَلَى دِينِكَ<br><span>Ya Allah, tetapkanlah hatiku di atas agama-Mu.</span><br><small>ISTIQOMAH 40 HARI · Semoga Allah menerima amalan kita.</small></footer>
+<script src="app.js"></script>
+</body>
+</html>

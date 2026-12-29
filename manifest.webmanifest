@@ -1,0 +1,17 @@
+{
+  "name": "ISTIQOMAH 40 HARI",
+  "short_name": "Istiqomah 40",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf4",
+  "theme_color": "#e8f0e4",
+  "description": "Jurnal ibadah peribadi 40 hari",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
