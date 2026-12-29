@@ -104,7 +104,24 @@
     <p>Modul ini disediakan untuk bacaan berperingkat, satu hadis sehari.</p>
     <p class="notice">Untuk menjaga ketepatan, teks Arab, terjemahan dan huraian 40 hadis perlu diisi atau disemak menggunakan edisi terjemahan yang dipercayai. Aplikasi ini tidak mereka-reka teks hadis.</p>
     <label for="hadithDay">Pilih hari / nombor hadis</label>
-    <select id="hadithDay"></select>
+    <select id="hadithDay"></select> <div class="card hadith-content" id="hadithContent">
+  <h3 id="hadithTitle"></h3>
+  <p id="hadithNarrator"></p>
+  <p class="arabic" id="hadithArabic" dir="rtl"></p>
+  <p><b>Bacaan Rumi:</b></p>
+  <p id="hadithRumi"></p>
+  <p><b>Maksud Hadis:</b></p>
+  <p id="hadithMeaning"></p>
+  <p><b>Pengajaran:</b></p>
+  <p id="hadithLesson"></p>
+  <p><b>Amalan Hari Ini:</b></p>
+  <p id="hadithPractice"></p>
+  <p class="tiny" id="hadithSource"></p>
+  <label>
+    <input type="checkbox" id="hadithDone">
+    Saya telah selesai membaca hadis ini.
+  </label>
+</div>
     <label for="hadithNote">Catatan pengajaran atau amalan saya</label>
     <textarea id="hadithNote" rows="4" placeholder="Tulis pengajaran yang dipelajari..."></textarea>
     <button class="primary full" id="saveHadith">Simpan catatan hadis</button>
