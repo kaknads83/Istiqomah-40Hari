@@ -17,7 +17,51 @@ function renderHadith(){
  document.getElementById("hadithPractice").textContent = h.amalan;
  document.getElementById("hadithSource").textContent = "Sumber: "+h.sumber+" | Status: "+h.status;
 }
+function renderMathurat(){
+  const container = document.getElementById("mathuratList");
+  if(!container) return;
 
+  const tajukSesi = session === "pagi"
+    ? "Al-Ma’thurat Pagi"
+    : "Al-Ma’thurat Petang";
+
+  container.innerHTML = `
+    <h3>${tajukSesi}</h3>
+    ${mathuratData.map(item => `
+      <div class="card">
+        <h3>${item.nombor}. ${item.tajuk}</h3>
+        <p class="arabic" dir="rtl">${item.arab}</p>
+        <p><b>Bacaan Rumi:</b></p>
+        <p>${item.rumi}</p>
+        <p><b>Maksud:</b></p>
+        <p>${item.maksud}</p>
+        <p class="tiny">Bilangan bacaan: ${item.ulangan} kali</p>
+      </div>
+    `).join("")}
+  `;
+}function renderMathurat(){
+  const container = document.getElementById("mathuratList");
+  if(!container) return;
+
+  const tajukSesi = session === "pagi"
+    ? "Al-Ma’thurat Pagi"
+    : "Al-Ma’thurat Petang";
+
+  container.innerHTML = `
+    <h3>${tajukSesi}</h3>
+    ${mathuratData.map(item => `
+      <div class="card">
+        <h3>${item.nombor}. ${item.tajuk}</h3>
+        <p class="arabic" dir="rtl">${item.arab}</p>
+        <p><b>Bacaan Rumi:</b></p>
+        <p>${item.rumi}</p>
+        <p><b>Maksud:</b></p>
+        <p>${item.maksud}</p>
+        <p class="tiny">Bilangan bacaan: ${item.ulangan} kali</p>
+      </div>
+    `).join("")}
+  `;
+}
 function load(){try{return {...blank(),...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{return blank()}}
 function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
 function arr(obj,k){return obj[k]||[]}
@@ -41,6 +85,7 @@ function render(){
  document.getElementById("hadithNote").value=data.hadithNotes[day]||"";
  document.getElementById("hadithSaved").textContent=data.hadithNotes[day]?"Catatan disimpan untuk hari ini.":"";
   renderHadith();
+  renderMathurat();
 }
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab,.panel").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById(b.dataset.tab).classList.add("active")}));
 document.getElementById("prevDay").onclick=()=>{day=Math.max(1,day-1);render()};
