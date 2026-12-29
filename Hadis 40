@@ -1,4 +1,3 @@
-const hadis40 = [];
 const hadis40 = [
   {
     nombor: 1,
