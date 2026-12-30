@@ -63,13 +63,21 @@ const mathuratData = [
     maksud: "Katakanlah: Aku berlindung kepada Tuhan manusia, Raja manusia, Tuhan yang disembah manusia, daripada kejahatan pembisik yang bersembunyi, yang membisikkan kejahatan ke dalam hati manusia, daripada golongan jin dan manusia.",
     ulangan: 3
   },
-    {
+      {
     nombor: 9,
-    tajuk: "Pujian di Waktu Pagi",
-    arab: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا شَرِيكَ لَهُ، لَا إِلَٰهَ إِلَّا هُوَ، وَإِلَيْهِ النُّشُورُ",
-    rumi: "Asbahna wa asbahal mulku lillah, walhamdu lillah, la syarika lah, la ilaha illa huwa, wa ilaihin nusyur.",
-    maksud: "Kami berpagi hari dan kerajaan ini milik Allah. Segala puji bagi Allah. Tiada sekutu bagi-Nya. Tiada Tuhan melainkan Dia dan kepada-Nya kami akan dibangkitkan.",
-    ulangan: 3
+    tajuk: "Zikir Pagi dan Petang",
+
+    arabPagi: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+
+    rumiPagi: "Asbahna wa asbahal-mulku lillah, walhamdu lillah. La ilaha illallahu wahdahu la syarika lah. Lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai'in qadir.",
+
+    arabPetang: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+
+    rumiPetang: "Amsayna wa amsal-mulku lillah, walhamdu lillah. La ilaha illallahu wahdahu la syarika lah. Lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai'in qadir.",
+
+    maksud: "Kami berada pada waktu pagi/petang dan seluruh kerajaan adalah milik Allah. Segala puji bagi Allah. Tiada Tuhan melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan segala pujian, dan Dia Maha Berkuasa atas setiap sesuatu.",
+
+    ulangan: 1
   },
   {
     nombor: 10,
