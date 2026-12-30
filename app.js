@@ -30,8 +30,8 @@ function renderMathurat(){
   const total = mathuratData.length;
   const percentage = Math.round((completed.length / total) * 100);
   const progressText = `${completed.length} daripada ${total} bacaan selesai`;
-const completionMessage = completed.length === total
-  ? "Alhamdulillah! Tahniah. Anda telah menyempurnakan bacaan Al-Ma’thurat. Semoga Allah menerima amalan kita. 🤲"
+const completionMessage = completed.length >= total
+  ? "🌷 Alhamdulillah! Tahniah. Anda telah menyempurnakan bacaan Al-Ma’thurat. Semoga Allah menerima amalan kita. 🤲"
   : "";
   container.innerHTML = `
     <h3>${tajukSesi}</h3>
