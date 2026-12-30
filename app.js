@@ -27,9 +27,20 @@ function renderMathurat(){
 
   const key = day + "_" + session;
   const completed = data.mathuratDone[key] || [];
+  const total = mathuratData.length;
+  const percentage = Math.round((completed.length / total) * 100);
+  const progressText = `${completed.length} daripada ${total} bacaan selesai`;
 
   container.innerHTML = `
     <h3>${tajukSesi}</h3>
+    <div class="card">
+  <p><b>Kemajuan ${tajukSesi}</b></p>
+  <p>${progressText}</p>
+  <div style="background:#e5e7eb;border-radius:20px;height:12px;">
+    <div style="background:#6b9b72;width:${percentage}%;height:12px;border-radius:20px;"></div>
+  </div>
+  <p>${percentage}% selesai</p>
+</div>
     ${mathuratData.map(item => `
       <div class="card">
         <h3>${item.nombor}. ${item.tajuk}</h3>
