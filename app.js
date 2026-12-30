@@ -2,7 +2,7 @@ const KEY="istiqomah40_v1";
 const tasks=["Menunaikan solat 5 waktu","Solat pada awal waktu","Tasbih Fatimah","Zikir harian","Doa harian","Al-Ma’thurat pagi","Al-Ma’thurat petang","Al-Quran sekurang-kurangnya 1 muka surat"];
 const prayers=["Subuh","Zohor","Asar","Maghrib","Isyak"];
 let data=load(),day=1,session="pagi",zikirName="Subhanallah";
-function blank(){return {days:{},prayers:{},mathurat:{},zikir:{},quran:{},hadithNotes:{}}}
+function blank(){return {days:{},prayers:{},mathurat:{},mathuratDone:{},zikir:{},quran:{},hadithNotes:{}}}
 function renderHadith(){
  const selectedDay = Number(document.getElementById("hadithDay").value || day);
  const h = hadis40.find(x => x.nombor === selectedDay);
@@ -25,6 +25,9 @@ function renderMathurat(){
     ? "Al-Ma’thurat Pagi"
     : "Al-Ma’thurat Petang";
 
+  const key = day + "_" + session;
+  const completed = data.mathuratDone[key] || [];
+
   container.innerHTML = `
     <h3>${tajukSesi}</h3>
     ${mathuratData.map(item => `
@@ -36,9 +39,16 @@ function renderMathurat(){
         <p><b>Maksud:</b></p>
         <p>${item.maksud}</p>
         <p class="tiny">Bilangan bacaan: ${item.ulangan} kali</p>
+        <label class="check">
+          <input type="checkbox"
+            data-mathurat="${item.nombor}"
+            ${completed.includes(item.nombor) ? "checked" : ""}>
+          <span>Selesai dibaca</span>
+        </label>
       </div>
     `).join("")}
   `;
+}
 function load(){try{return {...blank(),...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{return blank()}}
 function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
 function arr(obj,k){return obj[k]||[]}
@@ -70,10 +80,38 @@ document.getElementById("nextDay").onclick=()=>{day=Math.min(40,day+1);render()}
 document.getElementById("taskList").addEventListener("change",e=>{if(e.target.dataset.task!==undefined){let a=arr(data.days,day),i=+e.target.dataset.task;data.days[day]=e.target.checked?[...new Set([...a,i])]:a.filter(x=>x!==i);save()}});
 document.getElementById("prayerList").addEventListener("change",e=>{if(e.target.dataset.prayer!==undefined){let a=arr(data.prayers,day),i=+e.target.dataset.prayer;data.prayers[day]=e.target.checked?[...new Set([...a,i])]:a.filter(x=>x!==i);save()}});
 document.getElementById("zikirSelect").onchange=e=>{zikirName=e.target.value;render()};
+document.getElementById("mathuratList").addEventListener("change",e=>{
+  if(e.target.dataset.mathurat !== undefined){
+    const key = day + "_" + session;
+    const nombor = Number(e.target.dataset.mathurat);
+    const completed = data.mathuratDone[key] || [];
+
+    data.mathuratDone[key] = e.target.checked
+      ? [...new Set([...completed,nombor])]
+      : completed.filter(x=>x !== nombor);
+
+    localStorage.setItem(KEY,JSON.stringify(data));
+    renderMathurat();
+  }
+});
 document.getElementById("zikirPlus").onclick=()=>{data.zikir[zikirName]=(data.zikir[zikirName]||0)+1;save()};
 document.getElementById("zikirMinus").onclick=()=>{data.zikir[zikirName]=Math.max(0,(data.zikir[zikirName]||0)-1);save()};
 document.getElementById("zikirReset").onclick=()=>{if(confirm("Set semula kaunter zikir ini?")){data.zikir[zikirName]=0;save()}};
 document.querySelectorAll(".segment").forEach(b=>b.onclick=()=>{session=b.dataset.session;document.querySelectorAll(".segment").forEach(x=>x.classList.toggle("selected",x===b));render()});
+document.getElementById("mathuratList").addEventListener("change",e=>{
+  if(e.target.dataset.mathurat !== undefined){
+    const key = day + "_" + session;
+    const nombor = Number(e.target.dataset.mathurat);
+    const completed = data.mathuratDone[key] || [];
+
+    data.mathuratDone[key] = e.target.checked
+      ? [...new Set([...completed,nombor])]
+      : completed.filter(x=>x !== nombor);
+
+    localStorage.setItem(KEY,JSON.stringify(data));
+    renderMathurat();
+  }
+});
 document.getElementById("mathuratPlus").onclick=()=>{let k=day+"_"+session;data.mathurat[k]=(data.mathurat[k]||0)+1;save()};
 document.getElementById("mathuratMinus").onclick=()=>{let k=day+"_"+session;data.mathurat[k]=Math.max(0,(data.mathurat[k]||0)-1);save()};
 document.getElementById("mathuratReset").onclick=()=>{if(confirm("Set semula kaunter sesi ini?")){data.mathurat[day+"_"+session]=0;save()}};
