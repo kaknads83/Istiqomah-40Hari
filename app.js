@@ -30,7 +30,9 @@ function renderMathurat(){
   const total = mathuratData.length;
   const percentage = Math.round((completed.length / total) * 100);
   const progressText = `${completed.length} daripada ${total} bacaan selesai`;
-
+const completionMessage = completed.length === total
+  ? "Alhamdulillah! Tahniah. Anda telah menyempurnakan bacaan Al-Ma’thurat. Semoga Allah menerima amalan kita. 🤲"
+  : "";
   container.innerHTML = `
     <h3>${tajukSesi}</h3>
     <div class="card">
@@ -40,6 +42,9 @@ function renderMathurat(){
     <div style="background:#6b9b72;width:${percentage}%;height:12px;border-radius:20px;"></div>
   </div>
   <p>${percentage}% selesai</p>
+  <p style="color:#4f8057;font-weight:bold;text-align:center;">
+  ${completionMessage}
+</p>
 </div>
     ${mathuratData.map(item => `
       <div class="card">
