@@ -63,8 +63,16 @@ const mathuratData = [
     maksud: "Katakanlah: Aku berlindung kepada Tuhan manusia, Raja manusia, Tuhan yang disembah manusia, daripada kejahatan pembisik yang bersembunyi, yang membisikkan kejahatan ke dalam hati manusia, daripada golongan jin dan manusia.",
     ulangan: 3
   },
-  {
+    {
     nombor: 9,
+    tajuk: "Pujian di Waktu Pagi",
+    arab: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا شَرِيكَ لَهُ، لَا إِلَٰهَ إِلَّا هُوَ، وَإِلَيْهِ النُّشُورُ",
+    rumi: "Asbahna wa asbahal mulku lillah, walhamdu lillah, la syarika lah, la ilaha illa huwa, wa ilaihin nusyur.",
+    maksud: "Kami berpagi hari dan kerajaan ini milik Allah. Segala puji bagi Allah. Tiada sekutu bagi-Nya. Tiada Tuhan melainkan Dia dan kepada-Nya kami akan dibangkitkan.",
+    ulangan: 3
+  },
+  {
+    nombor: 10,
     tajuk: "Istighfar",
     arab: "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
     rumi: "Astaghfirullahal-'azim allazi la ilaha illa huwal hayyul qayyum wa atubu ilaih.",
