@@ -33,9 +33,9 @@ function renderMathurat(){
     ${mathuratData.map(item => `
       <div class="card">
         <h3>${item.nombor}. ${item.tajuk}</h3>
-        <p class="arabic" dir="rtl">${item.arab}</p>
+       <p class="arabic" dir="rtl">${session === "pagi" ? (item.arabPagi || item.arab) : (item.arabPetang || item.arab)}</p>
         <p><b>Bacaan Rumi:</b></p>
-        <p>${item.rumi}</p>
+        <p>${session === "pagi" ? (item.rumiPagi || item.rumi) : (item.rumiPetang || item.rumi)}</p>
         <p><b>Maksud:</b></p>
         <p>${item.maksud}</p>
         <p class="tiny">Bilangan bacaan: ${item.ulangan} kali</p>
