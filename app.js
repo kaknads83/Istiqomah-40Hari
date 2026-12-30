@@ -37,7 +37,7 @@ function renderMathurat(){
         <p><b>Bacaan Rumi:</b></p>
         <p>${session === "pagi" ? (item.rumiPagi || item.rumi) : (item.rumiPetang || item.rumi)}</p>
         <p><b>Maksud:</b></p>
-        <p>${item.maksud}</p>
+        <p>${session === "pagi" ? (item.maksudPagi || item.maksud) : (item.maksudPetang || item.maksud)}</p>
         <p class="tiny">Bilangan bacaan: ${item.ulangan} kali</p>
         <label class="check">
           <input type="checkbox"
