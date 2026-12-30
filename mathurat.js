@@ -75,8 +75,9 @@ const mathuratData = [
 
     rumiPetang: "Amsayna wa amsal-mulku lillah, walhamdu lillah. La ilaha illallahu wahdahu la syarika lah. Lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai'in qadir.",
 
-    maksud: "Kami berada pada waktu pagi/petang dan seluruh kerajaan adalah milik Allah. Segala puji bagi Allah. Tiada Tuhan melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan segala pujian, dan Dia Maha Berkuasa atas setiap sesuatu.",
+    maksudPagi: "Kami telah memasuki waktu pagi dan seluruh kerajaan adalah milik Allah. Segala puji bagi Allah. Tiada Tuhan melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan segala pujian, dan Dia Maha Berkuasa atas setiap sesuatu.",
 
+maksudPetang: "Kami telah memasuki waktu petang dan seluruh kerajaan adalah milik Allah. Segala puji bagi Allah. Tiada Tuhan melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan segala pujian, dan Dia Maha Berkuasa atas setiap sesuatu.",
     ulangan: 1
   },
   {
