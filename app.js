@@ -98,20 +98,6 @@ document.getElementById("zikirPlus").onclick=()=>{data.zikir[zikirName]=(data.zi
 document.getElementById("zikirMinus").onclick=()=>{data.zikir[zikirName]=Math.max(0,(data.zikir[zikirName]||0)-1);save()};
 document.getElementById("zikirReset").onclick=()=>{if(confirm("Set semula kaunter zikir ini?")){data.zikir[zikirName]=0;save()}};
 document.querySelectorAll(".segment").forEach(b=>b.onclick=()=>{session=b.dataset.session;document.querySelectorAll(".segment").forEach(x=>x.classList.toggle("selected",x===b));render()});
-document.getElementById("mathuratList").addEventListener("change",e=>{
-  if(e.target.dataset.mathurat !== undefined){
-    const key = day + "_" + session;
-    const nombor = Number(e.target.dataset.mathurat);
-    const completed = data.mathuratDone[key] || [];
-
-    data.mathuratDone[key] = e.target.checked
-      ? [...new Set([...completed,nombor])]
-      : completed.filter(x=>x !== nombor);
-
-    localStorage.setItem(KEY,JSON.stringify(data));
-    renderMathurat();
-  }
-});
 document.getElementById("mathuratPlus").onclick=()=>{let k=day+"_"+session;data.mathurat[k]=(data.mathurat[k]||0)+1;save()};
 document.getElementById("mathuratMinus").onclick=()=>{let k=day+"_"+session;data.mathurat[k]=Math.max(0,(data.mathurat[k]||0)-1);save()};
 document.getElementById("mathuratReset").onclick=()=>{if(confirm("Set semula kaunter sesi ini?")){data.mathurat[day+"_"+session]=0;save()}};
